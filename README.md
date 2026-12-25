@@ -3,6 +3,8 @@
 12 मिनट की सिनेमैटिक हिंदी डॉक्यूमेंट्री — **बिना किसी स्थिर इमेज स्लाइडशो के 100% असली चलते हुए Indian Railways HD वीडियो फ़ुटेज**, हिंदी वॉइसओवर (Neural), क्रिस्प देवनागरी सबटाइटल और YouTube पैक के साथ।
 
 ## सीधे डाउनलोड लिंक (1-क्लिक, बिना लॉगिन)
+- **🎬 मूवी-स्टाइल UE5 / AI Video Prompt Pack (Veo 3 / Kling / Runway):** [aadhi_raat_ki_chudail_movie_prompts.md](https://github.com/AnkitAhirwar2255/AnkitAhirwar04/blob/main/aadhi_raat_ki_chudail_movie_prompts.md)
+- **🔊 तैयार मल्टी-वॉइस हिंदी हॉरर ऑडियो + SFX (`aadhi_raat_ki_chudail_audio.m4a`, 946 KB, 57.43s):** [Download Horror Audio M4A](https://raw.githubusercontent.com/AnkitAhirwar2255/AnkitAhirwar04/main/aadhi_raat_ki_chudail_audio.m4a)
 - **👻 3D कार्टून हॉरर Short — 50fps (`aadhi_raat_ki_chudail_3d_50fps.mp4`, 12.4 MB, 57s, 9:16 720×1280 @ 50fps):** [Download 3D 50fps Horror Cartoon MP4](https://raw.githubusercontent.com/AnkitAhirwar2255/AnkitAhirwar04/main/aadhi_raat_ki_chudail_3d_50fps.mp4)
 - **👻 2D कार्टून हॉरर Short — Archive (`aadhi_raat_ki_chudail_shorts.mp4`, 7.3 MB, 57s, 24fps):** [Download 2D Horror Cartoon MP4](https://raw.githubusercontent.com/AnkitAhirwar2255/AnkitAhirwar04/main/aadhi_raat_ki_chudail_shorts.mp4)
 - **🎥 असली चलता हुआ लाइव-एक्शन HD वीडियो (`bharatiya_railway_live_hd.mp4`, 82 MB, 12 Min, 720p@24fps):** [Download Live-Action HD MP4](https://raw.githubusercontent.com/AnkitAhirwar2255/AnkitAhirwar04/main/bharatiya_railway_live_hd.mp4)
